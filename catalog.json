@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.3.4",
+        "version": "0.3.5",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.4/mach-atc-0.3.4.zip",
-          "size": 104275886,
-          "sha256": "9bc2863c8243442bae7870e3fa25e45fa9b7efa5bbce096e2a10df0ea69151c6"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.5/mach-atc-0.3.5.zip",
+          "size": 104336429,
+          "sha256": "0dc40d610c14931cefbb5236c00f6b924ae3e398bd1ac4fa49a2b261ce00867e"
         },
         "notes": {
-          "pt": "Passagem para a Torre ao alinhar com a final, também em aproximação curva como a de Zurique, visual e circuito.\nTeto da passagem para a Torre ligado à rampa de 3 graus, medido também sobre o campo em aeródromo alto.\nNome da aproximação sem o 0 quando não há sufixo, como ILS em vez de ILS 0.\nEspera de esteira na decolagem com alinhar e aguardar quando não há chegada próxima.\nO ATC chama você quando a pista libera depois de number two.\nDecolagem imediata com tráfego na final: cleared for immediate take-off, no delay na FAA e decolagem imediata no Brasil.\nCompanhias do mundo todo falam o nome, como Swiss e Austrian, pela tabela da FAA.\nCentro sem nome no simulador ganha o nome real pela AIP, como Swiss Radar, em 36 FIRs da Europa.\nPátio do tráfego sem falha falsa na primeira carga, e com o motivo no painel e no log quando falha.\nAvião que alinha atrás de pesado conta a esteira do líder que ainda vai correr.",
-          "en": "Handoff to Tower once aligned with the final, also on curved approaches like Zurich, visual approaches and circuits.\nThe Tower handoff ceiling follows the 3 degree path and is also measured above the field at high airports.\nApproach names without the 0 when there is no suffix, as ILS instead of ILS 0.\nWake turbulence wait on departure with line up and wait when no arrival is close.\nATC calls you when the runway is free after number two.\nImmediate take-off with traffic on final: cleared for immediate take-off, no delay under the FAA and decolagem imediata in Brazil.\nAirlines worldwide use their spoken name, like Swiss and Austrian, from the FAA table.\nA center the simulator does not name gets its real call sign from the AIP, like Swiss Radar, in 36 European FIRs.\nApron traffic no longer fails falsely on the first load, and shows the reason in the panel and the log when it fails.\nAn aircraft lining up behind a heavy counts the wake of a leader that has yet to roll."
+          "pt": "Avião de aviação geral não fica mais preso na vaga quando a rota até a pista cruza a pista de decolagem, como nas vagas 118 e 129 de Zurique.\nPTT do joystick reconhecido mesmo quando o joystick é ligado depois do host, com aviso no painel quando não há PTT disponível.\nMicrofone salvo não aparece mais como desconectado sem estar.\nLog sem o ruído das rotas por aerovia descartadas.\nDecolagem pela paralela quando a pista em uso é só de pouso, como em Madri, sem decolar de frente para quem pousa.",
+          "en": "General aviation aircraft no longer get stuck at the stand when the route to the runway crosses the departure runway, as at Zurich stands 118 and 129.\nJoystick PTT is detected even when the joystick is connected after the host, and the panel warns when no PTT is available.\nThe saved microphone no longer shows as disconnected when it is not.\nLess log noise from discarded airway routes.\nDepartures use the parallel runway when the active runway is landing only, as at Madrid, instead of taking off toward landing traffic."
         }
       },
       "category": {
