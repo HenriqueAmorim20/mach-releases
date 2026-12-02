@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.3.7",
+        "version": "0.3.8",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.7/mach-atc-0.3.7.zip",
-          "size": 104437654,
-          "sha256": "c835a704b66eac1dd4b1731d5c6a43d81137184adc373a0db12c3e4f63e73b04"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.8/mach-atc-0.3.8.zip",
+          "size": 104532363,
+          "sha256": "dbb30482e92499957b334abf1c8dbf0b68de9426c42f0c169dace8e58062c6b0"
         },
         "notes": {
-          "pt": "A pista de decolagem nunca é a mesma do pouso no sentido oposto, como na 14 e na 32 de Zurique, salvo quando o aeroporto não tem outra saída.\nO Solo não repete a mesma autorização de táxi a um avião parado ou bloqueado.\nUm avião da IA preso atrás de outro estacionado passa com cautela depois de 2 minutos, em vez de esperar para sempre.\nEmergência, atrás da chave Emergency, que vem desligada: respostas ao controle pelo painel, marca da emergência e desvio para o aeródromo adequado mais próximo.",
-          "en": "The departure runway is never the landing runway in the opposite direction, as with 14 and 32 at Zurich, unless the airport has no other way.\nGround no longer repeats the same taxi clearance to an aircraft that is stopped or blocked.\nAn AI aircraft held behind a parked one passes it with caution after 2 minutes instead of waiting forever.\nEmergencies, behind the Emergency switch, which ships off: replies to the controller from the panel, the emergency mark and the diversion to the nearest suitable aerodrome."
+          "pt": "Com o simulador pausado, o tráfego da IA também para: esperas e cruzamentos não vencem todos de uma vez na retomada.\nNa fala em português, números concordam com o substantivo: duas milhas, uma hora, duas pessoas, uma milha.\nO reconhecimento de voz entende uma e duas ditos por extenso antes de pessoas e horas.\nEmergência, atrás da chave Emergency, que vem desligada: emergência da IA, pista interditada, ocorrências do controle, falha de comunicação, TCAS, 7500 e frequência viva.",
+          "en": "With the simulator paused, AI traffic pauses too: holds and crossings no longer expire all at once on resume.\nIn Portuguese speech, numbers agree with the noun: duas milhas, uma hora, duas pessoas, uma milha.\nSpeech recognition understands uma and duas spoken in full before people and hours.\nEmergency, behind the Emergency key, which ships off: AI emergencies, closed runways, controller occurrences, communication failure, TCAS, 7500 and live frequency."
         }
       },
       "category": {
