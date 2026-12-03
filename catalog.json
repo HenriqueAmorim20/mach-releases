@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.3.8",
+        "version": "0.3.9",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.8/mach-atc-0.3.8.zip",
-          "size": 104532363,
-          "sha256": "dbb30482e92499957b334abf1c8dbf0b68de9426c42f0c169dace8e58062c6b0"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.9/mach-atc-0.3.9.zip",
+          "size": 104534351,
+          "sha256": "b8d0c800d10ce329b7f84c76b5336c9079309f045c2164314565d02099e7543e"
         },
         "notes": {
-          "pt": "Com o simulador pausado, o tráfego da IA também para: esperas e cruzamentos não vencem todos de uma vez na retomada.\nNa fala em português, números concordam com o substantivo: duas milhas, uma hora, duas pessoas, uma milha.\nO reconhecimento de voz entende uma e duas ditos por extenso antes de pessoas e horas.\nEmergência, atrás da chave Emergency, que vem desligada: emergência da IA, pista interditada, ocorrências do controle, falha de comunicação, TCAS, 7500 e frequência viva.",
-          "en": "With the simulator paused, AI traffic pauses too: holds and crossings no longer expire all at once on resume.\nIn Portuguese speech, numbers agree with the noun: duas milhas, uma hora, duas pessoas, uma milha.\nSpeech recognition understands uma and duas spoken in full before people and hours.\nEmergency, behind the Emergency key, which ships off: AI emergencies, closed runways, controller occurrences, communication failure, TCAS, 7500 and live frequency."
+          "pt": "Os aviões da IA voltam a pousar: as chegadas vêm ligadas por padrão.\nNa pista paralela, a IA espera a sua decolagem autorizada antes de decolar.\nEmergência, atrás da chave Emergency, que continua desligada: a emergência da IA termina com o voo, o controle não fala durante o TCAS nem na falha de comunicação, e os aeródromos de desvio têm o nome curto.",
+          "en": "AI aircraft land again: arrivals are now on by default.\nOn a parallel runway, AI traffic now waits for your cleared takeoff before departing.\nEmergency, behind the Emergency key, which stays off: the AI emergency ends with the flight, the controller stays quiet during TCAS and communication failure, and diversion airports use their short name."
         }
       },
       "category": {
