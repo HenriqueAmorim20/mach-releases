@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.3.10",
+        "version": "0.3.11",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.10/mach-atc-0.3.10.zip",
-          "size": 104537414,
-          "sha256": "b68dfe9fbdbc8dc2a7b178e41c9981d5bef1679e6a518c85caab08f224876b52"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.11/mach-atc-0.3.11.zip",
+          "size": 104544447,
+          "sha256": "7fac4b8e53695335340d1218bd37d0426fbff28bb98d5be6ca654d2ef42d6399"
         },
         "notes": {
-          "pt": "Na chegada pelos Estados Unidos, o Approach já dá a próxima descida na chamada inicial.\nA aproximação visual só é oferecida a até 20 NM do aeroporto e abaixo de 10.000 ft.\nQuando a chegada não termina num ponto inicial do ILS, o Approach dá vetores até a final e autoriza o ILS.\nO pedido de desvio para a alternativa some depois da autorização de aproximação e volta se você arremeter.\nO painel destacado não deixa mais uma faixa vazia no topo.",
-          "en": "On arrivals in the United States, Approach now gives the next descent on initial contact.\nThe visual approach is only offered within 20 NM of the airport and below 10,000 ft.\nWhen the arrival does not end at an ILS initial fix, Approach vectors you to the final and clears the ILS.\nThe request to divert to your alternate goes away once you are cleared for the approach and comes back if you go around.\nThe undocked panel no longer leaves an empty strip at the top."
+          "pt": "Com a pista de pouso fechada, o controle avisa o motivo e passa você para outra pista em uso ou dá uma espera até a reabertura.\nDepois de uma arremetida por pista fechada, os vetores não voltam para a mesma pista.\nOs vetores para o ILS usam a altitude publicada na carta no ponto de interceptação.\nAviões da IA cruzam uma pista fechada quando o cruzamento fica longe do avião parado nela.\nAs chegadas da IA seguem até a vaga depois de livrar a pista.\nO pátio não cria aviões com pouca memória livre nem logo depois de uma pausa, e tira aviões quando o fps cai.",
+          "en": "When your landing runway closes, the controller gives the reason and moves you to another runway in use, or holds you until it reopens.\nAfter a go-around for a closed runway, vectors no longer lead back to the same runway.\nVectors to the ILS use the altitude published on the chart at the intercept point.\nAI aircraft cross a closed runway when the crossing is far from the aircraft stopped on it.\nAI arrivals now taxi to their stand after vacating the runway.\nThe apron no longer adds aircraft when free memory is low or right after a pause, and removes aircraft when the frame rate drops."
         }
       },
       "category": {
