@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.3.12",
+        "version": "0.3.13",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.12/mach-atc-0.3.12.zip",
-          "size": 104543803,
-          "sha256": "15555879b90e5790944c3b8bbcdf97e6c655dd6801351a18147a6bf5cab07966"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.13/mach-atc-0.3.13.zip",
+          "size": 104572708,
+          "sha256": "f70fa43ef623c06c0aba7fb895c0e48b3b934fb24d9e614e9640b3c383019275"
         },
         "notes": {
-          "pt": "O Mach ATC volta a conectar ao simulador. Na 0.3.11 ele iniciava sem conexão.",
-          "en": "Mach ATC connects to the simulator again. In 0.3.11 it started without a connection."
+          "pt": "A nova opção \"Integração com o GSX\" prepara no GSX a vaga e o pushback que o ATC autorizou. Ela começa desligada.\nOs aviões da IA ficam mais separados na chegada.\nO controle espera 5 segundos antes de cobrar o código 7700.\nO log registra cada mudança de frequência do COM1 e se ela veio do app.",
+          "en": "The new \"GSX integration\" option sets up in GSX the stand and the pushback that ATC cleared. It is off by default.\nAI aircraft keep more separation on arrival.\nATC waits 5 seconds before asking about code 7700.\nThe log records every COM1 frequency change and whether the app made it."
         }
       },
       "category": {
