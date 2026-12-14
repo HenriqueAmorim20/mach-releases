@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.3.11",
+        "version": "0.3.12",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.11/mach-atc-0.3.11.zip",
-          "size": 104544447,
-          "sha256": "7fac4b8e53695335340d1218bd37d0426fbff28bb98d5be6ca654d2ef42d6399"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.12/mach-atc-0.3.12.zip",
+          "size": 104543803,
+          "sha256": "15555879b90e5790944c3b8bbcdf97e6c655dd6801351a18147a6bf5cab07966"
         },
         "notes": {
-          "pt": "Com a pista de pouso fechada, o controle avisa o motivo e passa você para outra pista em uso ou dá uma espera até a reabertura.\nDepois de uma arremetida por pista fechada, os vetores não voltam para a mesma pista.\nOs vetores para o ILS usam a altitude publicada na carta no ponto de interceptação.\nAviões da IA cruzam uma pista fechada quando o cruzamento fica longe do avião parado nela.\nAs chegadas da IA seguem até a vaga depois de livrar a pista.\nO pátio não cria aviões com pouca memória livre nem logo depois de uma pausa, e tira aviões quando o fps cai.",
-          "en": "When your landing runway closes, the controller gives the reason and moves you to another runway in use, or holds you until it reopens.\nAfter a go-around for a closed runway, vectors no longer lead back to the same runway.\nVectors to the ILS use the altitude published on the chart at the intercept point.\nAI aircraft cross a closed runway when the crossing is far from the aircraft stopped on it.\nAI arrivals now taxi to their stand after vacating the runway.\nThe apron no longer adds aircraft when free memory is low or right after a pause, and removes aircraft when the frame rate drops."
+          "pt": "O Mach ATC volta a conectar ao simulador. Na 0.3.11 ele iniciava sem conexão.",
+          "en": "Mach ATC connects to the simulator again. In 0.3.11 it started without a connection."
         }
       },
       "category": {
