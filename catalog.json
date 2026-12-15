@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.3.13",
+        "version": "0.3.14",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.13/mach-atc-0.3.13.zip",
-          "size": 104572708,
-          "sha256": "f70fa43ef623c06c0aba7fb895c0e48b3b934fb24d9e614e9640b3c383019275"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.3.14/mach-atc-0.3.14.zip",
+          "size": 104582458,
+          "sha256": "2a88f71398e7585cbce45ed44c5fd371a7fa9c1dbdf681a83d116d61943066a8"
         },
         "notes": {
-          "pt": "A nova opção \"Integração com o GSX\" prepara no GSX a vaga e o pushback que o ATC autorizou. Ela começa desligada.\nOs aviões da IA ficam mais separados na chegada.\nO controle espera 5 segundos antes de cobrar o código 7700.\nO log registra cada mudança de frequência do COM1 e se ela veio do app.",
-          "en": "The new \"GSX integration\" option sets up in GSX the stand and the pushback that ATC cleared. It is off by default.\nAI aircraft keep more separation on arrival.\nATC waits 5 seconds before asking about code 7700.\nThe log records every COM1 frequency change and whether the app made it."
+          "pt": "A Torre reage quando o avião se alinha com outra pista na chegada: pede confirmação, autoriza a pista certa ou manda arremeter, conforme a pista esteja livre.\nA arremetida segue o procedimento de aproximação perdida publicado, também depois de um PAN PAN.\nO QNH já cotejado não é repetido, e o ATC não fala de velocidade depois da troca para a Torre.\nCom a integração do GSX, a vaga também é encontrada pelo nome que aparece no menu do GSX.\nO app não desiste do pushback quando o push é conduzido pelo avião, como no Fenix.",
+          "en": "Tower reacts when the aircraft lines up with another runway on arrival: it asks for confirmation, clears the right runway or orders a go-around, depending on whether the runway is clear.\nThe go-around follows the published missed approach procedure, also after a PAN PAN.\nA QNH already read back is not repeated, and ATC no longer talks about speed after the handoff to Tower.\nWith the GSX integration, the stand is also found by the name shown in the GSX menu.\nThe app no longer gives up on the pushback when the aircraft drives the push, as in the Fenix."
         }
       },
       "category": {
