@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.5.0",
+        "version": "0.6.0",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.5.0/mach-atc-0.5.0.zip",
-          "size": 104821646,
-          "sha256": "499f203ee93e55a74c5cd7edb14948e11b080f548f0e30ccb77bc63dcc423db0"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.6.0/mach-atc-0.6.0.zip",
+          "size": 104844463,
+          "sha256": "0adb7bc3b6ee0a8d311612b4a4e8d57861d0f043c5ed65679474b08cd18fb63d"
         },
         "notes": {
-          "pt": "O rádio soa diferente conforme a distância: limpo perto da estação, com chiado no meio do caminho e com chiado e oscilação perto do limite do alcance.\nO clique ao abrir o rádio saiu, e o chiado curto ao fechar ficou só nas estações mais distantes.\nVozes novas, mais naturais e fluidas, em português e em inglês, com 20 pessoas diferentes entre controladores, copiloto e tráfego. Sem o modelo novo instalado, o app usa as vozes de antes.\nAs companhias estrangeiras são pronunciadas como em inglês na voz em português.\nO ATC diz o nome do VOR ou do NDB, como \"direto Caxias do Sul\", no lugar de soletrar o identificador.\nQuem chama o órgão errado ouve qual é o órgão certo e a frequência.\nO piloto pode pedir para repetir só um item da instrução.\n\"Afirmativo\" vale como confirmação.\nNa emergência, a prioridade vem em estágios. Depois de uma decolagem cancelada, a Torre manda livrar a pista e pergunta as intenções do piloto.\nO painel tem acabamento mais leve, com linhas finas.\nO app registra o FPS, o tempo do ATIS e, se ligado, o áudio de cada fala, para conferir as vozes depois de um voo.\nCorreções no reconhecimento do cotejo, nas altitudes e em cotejos de instruções antigas.",
-          "en": "The radio sounds different with distance: clean near the station, with static halfway and with static and fading near the edge of range.\nThe click when the radio opens is gone, and the short squelch tail at the end stays only on the farthest stations.\nNew voices, more natural and fluent, in Portuguese and English, with 20 different people across controllers, copilot and traffic. Without the new model installed, the app keeps the previous voices.\nForeign airlines are pronounced as in English in the Portuguese voice.\nATC says the name of the VOR or NDB, as in \"direct Caxias do Sul\", instead of spelling the identifier.\nCalling the wrong unit tells you the right unit and its frequency.\nThe pilot can ask to repeat a single item of the instruction.\n\"Affirmative\" counts as a confirmation.\nIn an emergency, priority comes in stages. After a rejected takeoff, Tower tells you to vacate the runway and asks for your intentions.\nThe panel has a lighter finish, with thin lines.\nThe app logs FPS, ATIS timing and, when enabled, the audio of each speech, to check the voices after a flight.\nFixes in readback recognition, altitudes and readbacks of older instructions."
+          "pt": "A instalação já traz os modelos de reconhecimento e de voz, sem passo à mão. São cerca de 1,4 GB na primeira vez, e as próximas atualizações só baixam modelo que mudou.\nSe a internet cair durante o download, instale de novo e ele continua de onde parou.\nQuando falta um modelo, o painel diz para instalar o app de novo.",
+          "en": "The installation now brings the speech recognition and voice models, with no manual step. It is about 1.4 GB the first time, and later updates only download models that changed.\nIf the internet drops during the download, install again and it continues from where it stopped.\nWhen a model is missing, the panel tells you to install the app again."
         }
       },
       "category": {
