@@ -1,15 +1,15 @@
 {
   "format": 1,
   "hub": {
-    "version": "1.0.5",
+    "version": "1.1.0",
     "package": {
-      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.0.5/MachHubSetup.exe",
-      "size": 66610568,
-      "sha256": "cd299e6c4a2b4e8f3dcb0e277b9280d37f42f536ddaaa3aa7acaf92a24827513"
+      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.1.0/MachHubSetup.exe",
+      "size": 66480589,
+      "sha256": "f9c7c29d998796f90196cc419e9c9f8c10fff4fed0775068922f55f8abd2c2c3"
     },
     "notes": {
-      "pt": "Novidades longas rolam dentro da janela de instalar e atualizar, com os botões sempre à vista.",
-      "en": "Long release notes scroll inside the install and update window, with the buttons always in view."
+      "pt": "Visual novo, com fundo mais escuro, linhas finas e cantos retos.\nNotas da versão recolhidas atrás de um link no detalhe do produto.\nBotões sem ícone e estado por ponto e texto.",
+      "en": "New look, with a darker background, thin lines and square corners.\nRelease notes collapsed behind a link in the product detail.\nButtons without icons and status as a dot and text."
     }
   },
   "products": [
