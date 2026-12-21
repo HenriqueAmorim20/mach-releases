@@ -1,15 +1,15 @@
 {
   "format": 1,
   "hub": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "package": {
-      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.1.0/MachHubSetup.exe",
-      "size": 66480589,
-      "sha256": "f9c7c29d998796f90196cc419e9c9f8c10fff4fed0775068922f55f8abd2c2c3"
+      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.1.1/MachHubSetup.exe",
+      "size": 66480640,
+      "sha256": "b29068dd0cc02cd4e11ebd033f980e9d151b408022a9b2984b1372ee4c9c79d6"
     },
     "notes": {
-      "pt": "Visual novo, com fundo mais escuro, linhas finas e cantos retos.\nNotas da versão recolhidas atrás de um link no detalhe do produto.\nBotões sem ícone e estado por ponto e texto.",
-      "en": "New look, with a darker background, thin lines and square corners.\nRelease notes collapsed behind a link in the product detail.\nButtons without icons and status as a dot and text."
+      "pt": "Linhas do resultado alinhadas na janela de instalar, atualizar e remover.\nBotão com contorno mostra um contorno só quando está em foco.",
+      "en": "Result lines aligned in the install, update and remove window.\nOutlined buttons show a single outline when focused."
     }
   },
   "products": [
