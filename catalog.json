@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.6.0",
+        "version": "0.6.1",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.6.0/mach-atc-0.6.0.zip",
-          "size": 104844463,
-          "sha256": "0adb7bc3b6ee0a8d311612b4a4e8d57861d0f043c5ed65679474b08cd18fb63d"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.6.1/mach-atc-0.6.1.zip",
+          "size": 120937200,
+          "sha256": "57c33c0f12262952364105c0dd209a2331c4e7adc9c9b33be14af9c2d8c63a82"
         },
         "notes": {
-          "pt": "A instalação já traz os modelos de reconhecimento e de voz, sem passo à mão. São cerca de 1,4 GB na primeira vez, e as próximas atualizações só baixam modelo que mudou.\nSe a internet cair durante o download, instale de novo e ele continua de onde parou.\nQuando falta um modelo, o painel diz para instalar o app de novo.",
-          "en": "The installation now brings the speech recognition and voice models, with no manual step. It is about 1.4 GB the first time, and later updates only download models that changed.\nIf the internet drops during the download, install again and it continues from where it stopped.\nWhen a model is missing, the panel tells you to install the app again."
+          "pt": "As vozes tocam bem mais rápido: agora são geradas na placa de vídeo.\nSe a placa não servir ou falhar no voo, a voz segue pelo processador e volta para a placa sozinha.\nO resto de uma fala não espera mais atrás de outra fala da mesma prioridade.",
+          "en": "Voices play much sooner: they are now generated on the graphics card.\nIf the card is not suitable or fails in flight, the voice goes on with the processor and returns to the card by itself.\nThe rest of a transmission no longer waits behind another one of the same priority."
         }
       },
       "category": {
