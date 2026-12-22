@@ -1,15 +1,15 @@
 {
   "format": 1,
   "hub": {
-    "version": "1.1.1",
+    "version": "1.2.0",
     "package": {
-      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.1.1/MachHubSetup.exe",
-      "size": 66480640,
-      "sha256": "b29068dd0cc02cd4e11ebd033f980e9d151b408022a9b2984b1372ee4c9c79d6"
+      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.2.0/MachHubSetup.exe",
+      "size": 66485929,
+      "sha256": "8ce67c7c6a66d7974a31b3751ebe7de85347be8597570c130b3cceee6c1c24a8"
     },
     "notes": {
-      "pt": "Linhas do resultado alinhadas na janela de instalar, atualizar e remover.\nBotão com contorno mostra um contorno só quando está em foco.",
-      "en": "Result lines aligned in the install, update and remove window.\nOutlined buttons show a single outline when focused."
+      "pt": "O catálogo de produtos agora é assinado. O Hub recusa um catálogo alterado fora da publicação oficial.\nSe o catálogo não passar na verificação, instalar e atualizar ficam indisponíveis, e remover continua funcionando.",
+      "en": "The product catalog is now signed. The Hub refuses a catalog changed outside the official release.\nIf the catalog fails verification, install and update are unavailable, and remove still works."
     }
   },
   "products": [
@@ -67,5 +67,6 @@
       },
       "displayName": "Mach ATC"
     }
-  ]
+  ],
+  "sequence": 1
 }
