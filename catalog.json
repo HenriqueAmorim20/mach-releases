@@ -1,15 +1,15 @@
 {
   "format": 1,
   "hub": {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "package": {
-      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.3.0/MachHubSetup.exe",
-      "size": 66567318,
-      "sha256": "323b8b4bd1e2ac718b8350138f4a73d88e3958d3c568879f5d9951381f529b96"
+      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.3.1/MachHubSetup.exe",
+      "size": 66593670,
+      "sha256": "96cfe52118c52b6ba42eb921e3fdf9c888b830a1a628e9865c1e49662ce2e97d"
     },
     "notes": {
-      "pt": "O Mach Hub agora tem conta, usada só nos produtos pagos. Você entra pelo navegador.\nNa compra pelo Mach Hub não há chave para digitar. A ativação neste computador é automática.\nA página de cada produto pago mostra o teste e a licença, e permite liberar o computador.",
-      "en": "Mach Hub now has an account, used only for paid products. You sign in through your browser.\nWhen you buy through Mach Hub there is no key to type. This computer is activated automatically.\nEach paid product page shows the trial and the license, and lets you release the computer."
+      "pt": "Novo em Relatar problema. O Mach Hub junta os registros dos últimos 2 dias em um arquivo para você anexar ao e-mail.\nNo arquivo, caminhos do perfil, nome de usuário do Windows e endereços de e-mail são trocados por marcas. Não vai áudio.\nNova opção Enviar números de uso, desligada de fábrica.\nLigada, envia versões, voos concluídos e encerramentos inesperados, no máximo uma vez por dia.",
+      "en": "New Report a problem screen. Mach Hub gathers the logs from the last 2 days into a file you can attach to an email.\nIn the file, profile paths, your Windows user name and email addresses are replaced with placeholders. No audio is included.\nNew option to send usage numbers, off by default.\nWhen on, it sends versions, completed flights and unexpected shutdowns, at most once a day."
     }
   },
   "products": [
@@ -69,5 +69,5 @@
       "paid": true
     }
   ],
-  "sequence": 5
+  "sequence": 6
 }
