@@ -49,24 +49,25 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.6.2",
-        "minHub": "1.0.0",
+        "version": "0.7.0",
+        "minHub": "1.3.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.6.2/mach-atc-0.6.2.zip",
-          "size": 120950864,
-          "sha256": "cf8fc9e3ec2ba031540e810e7b654afdd8613660724842ec8a9fcb7945bfa0cc"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.7.0/mach-atc-0.7.0.zip",
+          "size": 121503854,
+          "sha256": "6161d22dd7e31afa54418ebf311c88829a7163869a1e856820800f11dfacab36"
         },
         "notes": {
-          "pt": "O aviso de licenças de terceiros que acompanha o app foi corrigido: cita o eSpeak NG, que vai dentro do motor de voz, com a licença GPL-3.0 e o endereço do código-fonte.\nA tela Sobre, nas Configurações, credita o DECEA e as AIP de onde vêm os dados de espaço aéreo e de frequência.",
-          "en": "The third party notices that come with the app are corrected: they list eSpeak NG, which ships inside the speech engine, with its GPL-3.0 license and the address of its source code.\nThe About screen, in Settings, credits DECEA and the AIPs that the airspace and frequency data come from."
+          "pt": "Primeira versão paga do Mach ATC. A partir dela, iniciar o ATC pede o teste grátis ou uma licença.\nTeste grátis por 7 dias. A licença vale para 2 computadores.\nPara iniciar o ATC, atualize o Mach Hub e entre na sua conta.\nO teste só começa quando você confirma. O teste e a licença precisam de internet ao menos uma vez a cada 3 dias.\nUm voo em andamento não é interrompido pela licença.\nVocê pode declarar Mayday, Pan-Pan ou combustível mínimo por voz ou pelo painel. O código 7700 declara emergência.\nNa emergência, o controle pergunta o que falta e dá prioridade. Você pode pedir o aeródromo mais próximo ou fazer uma descida de emergência.\nO controle também responde ao 7600, ao 7500 e ao TCAS RA.\nSe você abortar a decolagem e avisar, a Torre manda livrar a pista e pergunta suas intenções.\nOutros aviões podem declarar emergência. A pista pode fechar, e a Torre pode cancelar sua decolagem ou mandar arremeter.\nEssas ocorrências começam em Raro. Mude ou desligue em Configurações, ATC, Ocorrências.\nCom tempo ruim no destino, o controle informa e pergunta suas intenções.\nA emergência é nova e foi testada em poucos voos e aviões.\nSaíram do app vozes que ele já não usava. As vozes que você ouve não mudam.\nPara ouvir os outros aviões, é preciso placa de vídeo com DirectX 12 e 1 GB de memória própria livre. Sem ela, ou se ela esquentar demais ou falhar, as falas deles aparecem só em texto.",
+          "en": "First paid version of Mach ATC. From now on, starting the ATC needs the free trial or a license.\n7-day free trial. The license covers 2 computers.\nTo start the ATC, update Mach Hub and sign in to your account.\nThe trial only starts when you confirm it. The trial and the license need internet at least once every 3 days.\nThe license never interrupts a flight in progress.\nYou can declare Mayday, Pan-Pan or minimum fuel by voice or from the panel. Squawking 7700 declares an emergency.\nIn an emergency, the controller asks for what is missing and gives you priority. You can request the nearest airport or make an emergency descent.\nThe controller also responds to 7600, 7500 and TCAS RA.\nIf you reject a takeoff and report it, the Tower tells you to vacate the runway and asks your intentions.\nOther aircraft can declare an emergency. The runway can close, and the Tower can cancel your takeoff or order a go-around.\nThese events start at Rare. Change or turn them off in Settings, ATC, Occurrences.\nWith bad weather at the destination, the controller tells you and asks your intentions.\nEmergencies are new and have been tested on few flights and aircraft.\nVoices the app no longer used were removed. The voices you hear do not change.\nHearing other aircraft requires a DirectX 12 graphics card with 1 GB of free dedicated memory. Without it, or if it overheats or fails, their calls show as text only."
         }
       },
       "category": {
         "pt": "Controle de tráfego",
         "en": "Air traffic control"
       },
-      "displayName": "Mach ATC"
+      "displayName": "Mach ATC",
+      "paid": true
     }
   ],
-  "sequence": 3
+  "sequence": 4
 }
