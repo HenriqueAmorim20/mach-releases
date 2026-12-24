@@ -22,16 +22,16 @@
         "en": "Automatic TLOD, OLOD and clouds by FPS."
       },
       "release": {
-        "version": "0.2.1",
+        "version": "0.3.0",
         "minHub": "1.0.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-fps-v0.2.1/mach-fps-0.2.1.zip",
-          "size": 46179897,
-          "sha256": "426ffddfb58b2c2609667fc783fef62a9ec0d5d7ef5784915c356d1c1815461d"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-fps-v0.3.0/mach-fps-0.3.0.zip",
+          "size": 46183631,
+          "sha256": "53bdaedf899b06f1101cca0fd66a80a4799d24e738701bda2eb6f3ed4223d3a3"
         },
         "notes": {
-          "pt": "No solo, o TLOD só baixa depois de 15 s seguidos abaixo do alvo. Movimento de câmera não derruba mais o TLOD.\r\nVoltar ao simulador depois de usar outra janela não reinicia mais o alvo automático nem o pico do TLOD.",
-          "en": "On the ground, TLOD only drops after 15 s in a row below the target. Camera movement no longer pulls TLOD down.\r\nReturning to the simulator from another window no longer resets the automatic target or the TLOD peak."
+          "pt": "Com V-Sync ou limitador de FPS, TLOD, OLOD e nuvens voltam a subir quando há folga. Antes podiam ficar no mínimo até o fim do voo.\nPara medir esse limite, a qualidade pode cair até o mínimo no começo do voo e de novo na subida.\nO painel mostra em quanto o FPS está travado.\nO painel tem visual novo. A tela de voo traz o alvo e o gráfico do FPS recente, e o tamanho do texto muda em Configurações.\nNa tela de início do voo, o TLOD baixa para 100 e o OLOD para 50, para usar menos memória. O ajuste normal começa com o voo.\nSe reduzir o TLOD ou o OLOD não melhora o FPS, o valor anterior volta.\nNo solo, TLOD e OLOD muito baixos sobem com menos folga de FPS.\nMudar TLOD e OLOD nas opções do simulador durante o voo não para mais o controle.",
+          "en": "With V-Sync or an FPS limiter, TLOD, OLOD and clouds go back up when there is headroom. Before, they could stay at the minimum until the end of the flight.\nTo measure that limit, quality may drop to the minimum at the start of the flight and again in the climb.\nThe panel shows the FPS value you are locked at.\nThe panel has a new look. The flight screen shows the target and a recent FPS chart, and text size can be changed in Settings.\nOn the flight start screen, TLOD drops to 100 and OLOD to 50 to use less memory. Normal adjustment starts with the flight.\nIf reducing TLOD or OLOD does not improve FPS, the previous value returns.\nOn the ground, very low TLOD and OLOD go up with less FPS headroom.\nChanging TLOD and OLOD in the simulator options during a flight no longer stops the control."
         }
       },
       "category": {
@@ -69,5 +69,5 @@
       "paid": true
     }
   ],
-  "sequence": 4
+  "sequence": 5
 }
