@@ -49,16 +49,16 @@
         "en": "Voice air traffic control."
       },
       "release": {
-        "version": "0.7.1",
+        "version": "0.7.2",
         "minHub": "1.3.0",
         "package": {
-          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.7.1/mach-atc-0.7.1.zip",
-          "size": 121543424,
-          "sha256": "37f64c9aa486dc84542e8fb5745d253f0fce93105c04752d0cd2c111814e2f7c"
+          "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-atc-v0.7.2/mach-atc-0.7.2.zip",
+          "size": 121551702,
+          "sha256": "08c328be105dc5bb7d729b9185d7087715960240453ead6dc85805eeab8f10b3"
         },
         "notes": {
-          "pt": "O rádio tem som novo, ajustado pelo rádio real de aviação. A voz sai mais cheia, com ruído ao fundo e um estalo curto no fim.\nO som de rádio vale agora também no pátio e perto do aeroporto.\nCom as vozes na placa de vídeo, as falas do controle não param mais depois do indicativo.\nPronúncia de chame e sul corrigida em português.\nDecolagem atrás de avião pesado. Quem já está alinhado na cabeceira espera 2 minutos, e não mais 3.\nEm pistas paralelas, a pista de pouso não troca mais a cada leitura do vento quando há vento de cauda no limite.\nO registro guardado no seu computador passa a incluir o caminho do voo, para o suporte refazer o que aconteceu.\nO app conta no seu computador os voos concluídos e os encerramentos inesperados. O envio é opcional e fica no Mach Hub.",
-          "en": "The radio has a new sound, matched to real aviation radio. Voices are fuller, with background noise and a short click at the end.\nThe radio sound now also applies on the apron and close to the airport.\nWith voices running on the graphics card, controller calls no longer pause after the callsign.\nFixed how the words chame and sul are pronounced in Portuguese.\nDeparting behind a heavy aircraft. A plane already lined up at the runway threshold now waits 2 minutes instead of 3.\nOn parallel runways, the landing runway no longer flips on every wind update when the tailwind is at the limit.\nThe log stored on your computer now includes the flight path, so support can work out what happened.\nThe app counts completed flights and unexpected shutdowns on your computer. Sending them is optional and done in Mach Hub."
+          "pt": "Novo em Configurações: Relatar problema abre o Mach Hub na tela do relato. Pede o Mach Hub 1.3.2 ou mais novo.\nPush-back corrigido em vagas de lado. A cauda não vai mais para o lado da saída do pátio, e o avião termina voltado para o táxi.",
+          "en": "New in Settings: Report a problem opens Mach Hub on the report screen. Requires Mach Hub 1.3.2 or newer.\nFixed push-back at sideways stands. The tail no longer goes toward the apron exit, and the aircraft ends up facing the taxi route."
         }
       },
       "category": {
@@ -69,5 +69,5 @@
       "paid": true
     }
   ],
-  "sequence": 8
+  "sequence": 9
 }
