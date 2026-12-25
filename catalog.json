@@ -1,15 +1,15 @@
 {
   "format": 1,
   "hub": {
-    "version": "1.3.1",
+    "version": "1.3.2",
     "package": {
-      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.3.1/MachHubSetup.exe",
-      "size": 66593670,
-      "sha256": "96cfe52118c52b6ba42eb921e3fdf9c888b830a1a628e9865c1e49662ce2e97d"
+      "url": "https://github.com/HenriqueAmorim20/mach-releases/releases/download/mach-hub-v1.3.2/MachHubSetup.exe",
+      "size": 66599456,
+      "sha256": "46c8346817fbf1e51c10ee547a871ffd3089f6cac7366cff488ce9f10eecbd3f"
     },
     "notes": {
-      "pt": "Novo em Relatar problema. O Mach Hub junta os registros dos últimos 2 dias em um arquivo para você anexar ao e-mail.\nNo arquivo, caminhos do perfil, nome de usuário do Windows e endereços de e-mail são trocados por marcas. Não vai áudio.\nNova opção Enviar números de uso, desligada de fábrica.\nLigada, envia versões, voos concluídos e encerramentos inesperados, no máximo uma vez por dia.",
-      "en": "New Report a problem screen. Mach Hub gathers the logs from the last 2 days into a file you can attach to an email.\nIn the file, profile paths, your Windows user name and email addresses are replaced with placeholders. No audio is included.\nNew option to send usage numbers, off by default.\nWhen on, it sends versions, completed flights and unexpected shutdowns, at most once a day."
+      "pt": "Relatar problema agora envia direto. Descreva o que aconteceu e clique em Enviar, sem precisar escrever um e-mail.\nAntes de enviar, você vê quais dados vão junto. Nenhum áudio é enviado.\nSe o envio falhar, você pode salvar o arquivo e mandar por e-mail.\nAs barras de rolagem ficaram mais finas.",
+      "en": "Report a problem now sends directly. Describe what happened and click Send, with no email to write.\nBefore sending, you can see what data goes with it. No audio is sent.\nIf sending fails, you can save the file and email it.\nScroll bars are now thinner."
     }
   },
   "products": [
@@ -69,5 +69,5 @@
       "paid": true
     }
   ],
-  "sequence": 7
+  "sequence": 8
 }
